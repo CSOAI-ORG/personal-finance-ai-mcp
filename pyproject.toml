@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "personal-finance-ai-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Personal Finance Ai automation via MCP. Includes track budget, calculate savings, plan debt payoff. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-personal-finance-ai-mcp = "server:main"
-personal_finance_ai_mcp = "server:main"
+personal-finance-ai-mcp = "personal_finance_ai_mcp.server:main"
+personal_finance_ai_mcp = "personal_finance_ai_mcp.server:main"
+
+[tool.setuptools]
+packages = ["personal_finance_ai_mcp"]

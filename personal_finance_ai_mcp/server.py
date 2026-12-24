@@ -10,7 +10,7 @@ investment analysis, and tax estimation.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 import math
